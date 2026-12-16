@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ME_ZAMOWIENIA — dokumentacja aplikacji</title>
+<meta name="description" content="Opis aplikacji ME_ZAMOWIENIA i planowanej integracji z Allegro REST API.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f8;color:#182538;font:17px/1.65 system-ui,sans-serif}main{max-width:850px;margin:36px auto;padding:32px;background:white;border-radius:16px}header{border-bottom:2px solid #dce4ef;padding-bottom:20px}h1{font-size:clamp(28px,5vw,43px);line-height:1.2;margin:8px 0}h2{font-size:23px;margin-top:30px}small,.muted{color:#485b70}li{margin:5px 0}a{color:#1454a0}footer{margin-top:32px;border-top:1px solid #dce4ef;padding-top:16px} @media(max-width:600px){main{margin:0;padding:20px;border-radius:0}}
+</style>
+</head>
+<body><main>
+<header>
+<small>Dokumentacja aplikacji · wersja 1.0.0 (planowana)</small>
+<h1>ME_ZAMOWIENIA</h1>
+<p>Moduł obsługi zamówień i integracji magazynu Magazyn ME z Allegro.</p>
+</header>
+<section><h2>Przeznaczenie</h2>
+<p>Aplikacja jest projektowana na potrzeby wewnętrznej obsługi sprzedaży. Jej celem jest połączenie informacji o zamówieniach Allegro z produktami i stanami w systemie Magazyn ME.</p></section>
+<section><h2>Planowany zakres</h2>
+<ul>
+<li>Pobieranie zamówień i ich statusów z Allegro.</li>
+<li>Przypisywanie pozycji zamówień do produktów magazynowych według SKU lub identyfikatora oferty.</li>
+<li>Monitorowanie statusów ofert i zamówień.</li>
+<li>Przygotowanie obsługi wysyłek i etykiet w zakresie dostępnych uprawnień API.</li>
+<li>Synchronizacja stanów magazynowych według reguł ustalonych przez operatora.</li>
+</ul>
+<p class="muted">Zakres opisuje plan rozwoju. Dostępność poszczególnych funkcji zależy od wdrożonej wersji i uprawnień konta.</p></section>
+<section><h2>Integracja z Allegro</h2>
+<p>Projektowana integracja wykorzystuje Allegro REST API i autoryzację OAuth 2.0. Aplikacja identyfikuje swoje zapytania własnym nagłówkiem User-Agent zgodnym z nazwą i wersją aplikacji.</p>
+<p>Dokumentacja API i autoryzacji jest dostępna na <a href="https://developer.allegro.pl/">Allegro Developer Portal</a>.</p></section>
+<section><h2>Bezpieczeństwo danych</h2>
+<p>Dostęp do danych powinien być ograniczony do uprawnień niezbędnych do realizacji funkcji. Sekrety klienta i tokeny OAuth należy przechowywać w chronionej konfiguracji. Dokumentacja publiczna nie zawiera danych klientów ani danych uwierzytelniających.</p></section>
+<section><h2>Utrzymanie</h2>
+<p>Za utrzymanie aplikacji odpowiada administrator systemu Magazyn ME. Problemy z integracją należy zgłaszać administratorowi wraz z wersją aplikacji, czasem błędu i zanonimizowanym komunikatem.</p></section>
+<footer><small>ME_ZAMOWIENIA · Dokumentacja informacyjna aplikacji wewnętrznej</small></footer>
+</main></body></html>
